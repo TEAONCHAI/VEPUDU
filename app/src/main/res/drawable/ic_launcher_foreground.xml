@@ -1,0 +1,49 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer Shield / Badge Outline -->
+    <path
+        android:fillColor="#3E1A0A"
+        android:pathData="M24,20 C40,8 68,8 84,20 L92,68 L54,98 L16,68 Z" />
+    <path
+        android:fillColor="#FF385C"
+        android:pathData="M27,22 C41,11 67,11 81,22 L88,66 L54,94 L20,66 Z" />
+    
+    <!-- Kadai Wok Bowl -->
+    <path
+        android:fillColor="#3E1A0A"
+        android:pathData="M32,46 C34,60 74,60 76,46 Z" />
+    <path
+        android:fillColor="#E67E22"
+        android:pathData="M34,47 C36,58 72,58 74,47 Z" />
+
+    <!-- Red / Flame Chilies -->
+    <path
+        android:fillColor="#C0392B"
+        android:pathData="M42,38 Q46,24 53,26 Q48,40 42,38 Z" />
+    <path
+        android:fillColor="#C0392B"
+        android:pathData="M66,38 Q62,24 55,26 Q60,40 66,38 Z" />
+
+    <!-- Green Leaves -->
+    <path
+        android:fillColor="#27AE60"
+        android:pathData="M54,32 C58,28 58,36 54,36 C50,36 50,28 54,32 Z" />
+
+    <!-- Banner Ribbon with Dark Slate Border -->
+    <path
+        android:fillColor="#3E1A0A"
+        android:pathData="M18,68 L90,68 L90,86 L18,86 Z" />
+    <path
+        android:fillColor="#FF385C"
+        android:pathData="M20,70 L88,70 L88,84 L20,84 Z" />
+
+    <!-- VEPUDU Text Block in White -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M28,73 L31,73 L33,80 L35,73 L38,73 L34,82 L32,82 Z M40,73 L46,73 L46,75 L42,75 L42,76 L45,76 L45,78 L42,78 L42,80 L46,80 L46,82 L40,82 Z M48,73 L54,73 C56,73 57,74 57,76 C57,78 56,79 54,79 L51,79 L51,82 L48,82 Z M51,75 L51,77 L53,77 C54,77 54,76 54,75 Z M59,73 L62,73 L62,79 C62,81 64,81 65,81 C66,81 68,81 68,73 L71,73 L71,79 C71,82 68,83 65,83 C62,83 59,82 59,79 Z M73,73 L77,73 C80,73 82,75 82,78 C82,81 80,82 77,82 L73,82 Z M76,75 L76,80 L77,80 C79,80 79,79 79,78 C79,76 79,75 77,75 Z" />
+</vector>
+
+

@@ -1,0 +1,8 @@
+{
+  "name": "Vepudu",
+  "description": "Production-grade food delivery platform with Restaurant and Home Kitchen modes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
